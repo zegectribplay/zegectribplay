@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2000&pause=500&color=ab9c72&center=true&vCenter=true&width=500&lines=Baby+i'm+preying+on+you+tonight,;hunt+you+down,+eat+you+alive.;Just+like+animals,+animals;Like+animal-mals.">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2000&pause=500&color=948b73&center=true&vCenter=true&width=500&lines=Baby+i'm+preying+on+you+tonight,;hunt+you+down,+eat+you+alive.;Just+like+animals,+animals;Like+animal-mals.">
